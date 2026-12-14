@@ -1,0 +1,19 @@
+# BaseFlood Engineering
+
+> BaseFlood Engineering PLLC is a specialized flood risk consulting practice: "the specialist's specialist" for FEMA compliance. It helps engineering firms, developers, municipalities, and floodplain managers with complex FEMA map revisions, hydraulic modeling, floodway analysis, and NFIP regulatory compliance, with principal-level engagement on every project.
+
+## Services
+
+- [Services](https://baseflood.com/services): Overview of FEMA map revisions and Letters of Map Change (LOMA, LOMR), HEC-RAS and HEC-HMS hydraulic and hydrologic modeling, floodway and no-rise analysis, floodplain delineation and Base Flood Elevation determination, NFIP regulatory compliance, and technical review.
+- [Training](https://baseflood.com/training): Custom training programs for engineering teams and municipalities on FEMA compliance, HEC-RAS modeling, and floodplain ordinance administration.
+
+## About and process
+
+- [About](https://baseflood.com/about): Who BaseFlood is, principal credentials, and the focused FEMA flood risk practice.
+- [Working With Us](https://baseflood.com/working-with-us): How engagements work: free initial consult, scope and proposal with fixed or not-to-exceed fee, then analysis and delivery of documentation ready for FEMA review. Partnership models include white-label, subconsultant, technical review, and overflow capacity.
+- [FAQ](https://baseflood.com/faq): Common questions, including when to bring BaseFlood in, working directly with developers versus through engineering firms, and help after FEMA has pushed back on a submittal.
+
+## Resources and contact
+
+- [Resources](https://baseflood.com/resources): Curated FEMA references, modeling tools, and flood risk terminology.
+- [Contact](https://baseflood.com/contact): Start a conversation about a project or a stalled submittal.
